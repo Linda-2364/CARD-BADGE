@@ -1,0 +1,571 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: linear-gradient(135deg, #0a1a3d 0%, #1a365d 100%);
+    min-height: 100vh;
+    padding: 2rem;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER ELEGANTE PARA ROVIN */
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2.5rem 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    margin-bottom: 1.5rem;
+}
+
+.logo-text {
+    color: #d4af37; /* Dorado elegante */
+    font-size: 3.2rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #d4af37;
+}
+
+.tagline {
+    color: #c0c0c0;
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-top: 0.5rem;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: #e0e0e0;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 300;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+}
+
+.info-note {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.info-note i {
+    color: #d4af37;
+    margin-right: 8px;
+}
+
+/* ==============================
+   CARD GRID CONTAINER - 3 COLUMNAS
+   ============================== */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+/* ==============================
+   CARD CONTAINER ELEGANTE
+   ============================== */
+.card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+    border-color: #d4af37;
+}
+
+/* Línea superior dorada */
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #d4af37, #b8941f);
+    z-index: 5;
+}
+
+/* ==============================
+   BADGES POSICIONADOS - ESTILO ELEGANTE
+   ============================== */
+.badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 20;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 3px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    animation: badgeFadeIn 0.5s ease-out forwards;
+    font-family: 'Helvetica Neue', sans-serif;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@keyframes badgeFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Variantes de badges para ropa masculina */
+.badge-new {
+    background: linear-gradient(135deg, #1a365d 0%, #2d4a7c 100%);
+    color: #d4af37;
+    top: 1rem;
+    left: 1rem;
+    right: auto;
+    border: 1px solid #d4af37;
+}
+
+.badge-discount {
+    background: linear-gradient(135deg, #8b0000 0%, #b22222 100%);
+    color: white;
+    font-size: 0.8rem;
+    padding: 0.7rem 1.3rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.badge-hot {
+    background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);
+    color: white;
+    top: 1rem;
+    left: 1rem;
+    right: auto;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.badge-limited {
+    background: linear-gradient(135deg, #4b0082 0%, #6a0dad 100%);
+    color: white;
+    font-size: 0.7rem;
+    padding: 0.6rem 1.1rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.badge-premium {
+    background: linear-gradient(135deg, #0a1a3d 0%, #1a365d 100%);
+    color: #d4af37;
+    border: 2px solid #d4af37;
+    top: 1rem;
+    left: 1rem;
+    right: auto;
+    padding: 0.6rem 1.3rem;
+}
+
+.badge-bestseller {
+    background: linear-gradient(135deg, #d4af37 0%, #b8941f 100%);
+    color: #0a1a3d;
+    font-weight: 800;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ==============================
+   CARD IMAGE - ESTILO PARA PRENDAS
+   ============================== */
+.card-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+    background: #f5f5f5;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+    filter: brightness(0.95);
+}
+
+.card:hover .card-image img {
+    transform: scale(1.08);
+    filter: brightness(1);
+}
+
+/* ==============================
+   CARD CONTENT - ESTILO ELEGANTE
+   ============================== */
+.card-content {
+    padding: 1.8rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background: white;
+}
+
+.card-content h3 {
+    color: #1a365d; /* Azul marino oscuro */
+    margin-bottom: 0.8rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.4;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+.card-content p {
+    color: #555; /* Gris oscuro para buen contraste */
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    flex-grow: 1;
+}
+
+/* ==============================
+   CARD FOOTER - ESTILO ELEGANTE
+   ============================== */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eaeaea;
+    margin-top: auto;
+}
+
+.price-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1a365d; /* Azul marino */
+    line-height: 1;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+.price::before {
+    content: '$';
+    font-size: 1rem;
+    margin-right: 2px;
+    opacity: 0.9;
+}
+
+.price-note {
+    font-size: 0.85rem;
+    color: #777;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+.btn {
+    background: linear-gradient(135deg, #1a365d 0%, #2d4a7c 100%);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 8px rgba(26, 54, 93, 0.3);
+    font-family: 'Helvetica Neue', sans-serif;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #2d4a7c 0%, #3d5a8c 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(26, 54, 93, 0.4);
+    border-color: #d4af37;
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn i {
+    font-size: 0.9rem;
+}
+
+/* ==============================
+   SECCIÓN EXPLICATIVA
+   ============================== */
+.position-info {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 2rem;
+    margin-top: 3rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.position-info h3 {
+    color: #d4af37;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+.position-info h3 i {
+    color: #d4af37;
+}
+
+.position-info p {
+    color: #e0e0e0;
+    margin-bottom: 1.2rem;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+.code-example {
+    background: rgba(10, 26, 61, 0.8);
+    color: #f0f0f0;
+    padding: 1.5rem;
+    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-top: 1rem;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    overflow-x: auto;
+}
+
+.code-example .property {
+    color: #4dabf7; /* Azul claro */
+    font-weight: bold;
+}
+
+.code-example .value {
+    color: #69db7c; /* Verde suave */
+    font-weight: bold;
+}
+
+.code-example .comment {
+    color: #adb5bd; /* Gris claro */
+    font-style: italic;
+}
+
+/* ==============================
+   FOOTER ELEGANTE
+   ============================== */
+.footer {
+    text-align: center;
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+    color: #c0c0c0;
+    font-size: 0.9rem;
+}
+
+.footer-contact {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: #b0b0b0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-contact i {
+    color: #d4af37;
+    margin-right: 5px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+@media (max-width: 1024px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.8rem;
+    }
+    
+    .container {
+        max-width: 800px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 1.5rem 1rem;
+    }
+    
+    .header {
+        padding: 2rem 1.5rem;
+        margin-bottom: 2.5rem;
+    }
+    
+    .logo-text {
+        font-size: 2.5rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .cards-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto 3rem;
+        gap: 1.8rem;
+    }
+    
+    .badge {
+        top: 0.8rem;
+        right: 0.8rem;
+        font-size: 0.7rem;
+        padding: 0.5rem 1rem;
+    }
+    
+    .card-image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 1rem;
+    }
+    
+    .header {
+        padding: 1.5rem 1rem;
+        border-radius: 8px;
+    }
+    
+    .logo-text {
+        font-size: 2rem;
+        letter-spacing: 2px;
+    }
+    
+    .tagline {
+        font-size: 1rem;
+    }
+    
+    .subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .card-content {
+        padding: 1.5rem;
+    }
+    
+    .card-content h3 {
+        font-size: 1.3rem;
+    }
+    
+    .price {
+        font-size: 1.6rem;
+    }
+    
+    .btn {
+        padding: 0.7rem 1.5rem;
+        font-size: 0.85rem;
+    }
+    
+    .cards-grid {
+        gap: 1.5rem;
+    }
+    
+    .footer-contact {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+/* ANIMACIÓN SUAVE PARA LAS CARDS */
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: cardAppear 0.5s ease-out forwards;
+}
+
+.card:nth-child(1) { animation-delay: 0.1s; }
+.card:nth-child(2) { animation-delay: 0.2s; }
+.card:nth-child(3) { animation-delay: 0.3s; }
+.card:nth-child(4) { animation-delay: 0.4s; }
+.card:nth-child(5) { animation-delay: 0.5s; }
+.card:nth-child(6) { animation-delay: 0.6s; }
+
+/* EFECTO DE FOCO PARA ACCESIBILIDAD */
+.card:focus-within {
+    outline: 2px solid #d4af37;
+    outline-offset: 3px;
+}
+
+/* MEJORA DE ACCESIBILIDAD */
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .badge,
+    .btn,
+    .card-image img {
+        animation: none;
+        transition: none;
+    }
+}
+
+/* EFECTO DE HOVER MÁS SUAVE */
+.card:hover .card-content h3 {
+    color: #0a1a3d;
+    transition: color 0.3s ease;
+}
